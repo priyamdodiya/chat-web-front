@@ -8,7 +8,7 @@ export const fetchMessages = createAsyncThunk(
   async (receiverId, { rejectWithValue }) => {
     try {
       axios.defaults.withCredentials = true;
-      const res = await axios.get(`https://chat-app-6z87.onrender.com/api/v1/message/${receiverId}`);
+      const res = await axios.get(`http://localhost:6060/api/v1/message/${receiverId}`);
       const data = Array.isArray(res.data) ? res.data : []; // Ensure it's an array
       localStorage.setItem(`messages_${receiverId}`, JSON.stringify(data));
       return data;
@@ -25,7 +25,7 @@ export const sendMessage = createAsyncThunk(
   async ({ receiverId, message, senderId,socket }, { rejectWithValue }) => {
     try {
       axios.defaults.withCredentials = true;
-      const res = await axios.post(`https://chat-app-6z87.onrender.com/api/v1/message/send/${receiverId}`, {
+      const res = await axios.post(`http://localhost:6060/api/v1/message/send/${receiverId}`, {
         message,
       });
 
