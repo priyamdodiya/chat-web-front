@@ -1,0 +1,13 @@
+.home-container {
+  width: 100vw;
+  height: 93.1vh;
+  background: linear-gradient(135deg, #f0f2f5 0%, #e9ecef 100%);
+  display: flex;
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .home-container {
+    flex-direction: column;
+  }
+}
