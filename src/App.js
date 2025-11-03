@@ -56,8 +56,8 @@ function App() {
 
   useEffect(() => {
     if (authUser) {
-      const socket = io("http://localhost:6060", {
-        // const socket = io("https://chat-app-6z87.onrender.com", {
+      // const socket = io("http://localhost:6060", {
+        const socket = io("https://chat-web-back.onrender.com", {
         query: {
           userId: authUser._id // ✅ correct spelling
         }

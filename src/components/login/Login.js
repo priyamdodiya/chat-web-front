@@ -21,7 +21,7 @@ const Login = () => {
     e.preventDefault();
 
     try {
-      const res = await axios.post(`http://localhost:6060/api/v1/user/login`, user, {
+      const res = await axios.post(`https://chat-web-back.onrender.com/api/v1/user/login`, user, {
         headers: {
           "Content-Type": "application/json"
         },
